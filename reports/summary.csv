@@ -1,0 +1,19 @@
+segment_type,segment_value,customers,churned,churn_rate_pct
+contract_type,Month-to-month,2195,780,35.54
+contract_type,One year,1037,172,16.59
+contract_type,Two year,768,114,14.84
+tenure_band,0-12 months,1409,532,37.76
+tenure_band,13-24 months,877,256,29.19
+tenure_band,25-48 months,926,197,21.27
+tenure_band,49-72 months,788,81,10.28
+charges_band,<= $40,861,123,14.29
+charges_band,$41-70,1403,306,21.81
+charges_band,$71-90,1136,389,34.24
+charges_band,> $90,600,248,41.33
+internet_service,DSL,1401,302,21.56
+internet_service,Fiber optic,1755,641,36.52
+internet_service,No,844,123,14.57
+payment_method,Bank transfer,1057,238,22.52
+payment_method,Credit card,952,239,25.11
+payment_method,Electronic check,1385,455,32.85
+payment_method,Mailed check,606,134,22.11

@@ -1,0 +1,111 @@
+{
+  "total_customers": 4000,
+  "churned_customers": 1066,
+  "retained_customers": 2934,
+  "churn_rate_pct": 26.65,
+  "avg_monthly_charges_churned": 71.86,
+  "avg_monthly_charges_retained": 59.72,
+  "avg_tenure_months_churned": 18.0,
+  "avg_tenure_months_retained": 30.0,
+  "monthly_revenue_at_risk": 76607.26,
+  "churn_by_contract": {
+    "Month-to-month": {
+      "customers": 2195,
+      "churned": 780,
+      "churn_rate_pct": 35.54
+    },
+    "One year": {
+      "customers": 1037,
+      "churned": 172,
+      "churn_rate_pct": 16.59
+    },
+    "Two year": {
+      "customers": 768,
+      "churned": 114,
+      "churn_rate_pct": 14.84
+    }
+  },
+  "churn_by_tenure_band": {
+    "0-12 months": {
+      "customers": 1409,
+      "churned": 532,
+      "churn_rate_pct": 37.76
+    },
+    "13-24 months": {
+      "customers": 877,
+      "churned": 256,
+      "churn_rate_pct": 29.19
+    },
+    "25-48 months": {
+      "customers": 926,
+      "churned": 197,
+      "churn_rate_pct": 21.27
+    },
+    "49-72 months": {
+      "customers": 788,
+      "churned": 81,
+      "churn_rate_pct": 10.28
+    }
+  },
+  "churn_by_charges_band": {
+    "<= $40": {
+      "customers": 861,
+      "churned": 123,
+      "churn_rate_pct": 14.29
+    },
+    "$41-70": {
+      "customers": 1403,
+      "churned": 306,
+      "churn_rate_pct": 21.81
+    },
+    "$71-90": {
+      "customers": 1136,
+      "churned": 389,
+      "churn_rate_pct": 34.24
+    },
+    "> $90": {
+      "customers": 600,
+      "churned": 248,
+      "churn_rate_pct": 41.33
+    }
+  },
+  "churn_by_internet_service": {
+    "DSL": {
+      "customers": 1401,
+      "churned": 302,
+      "churn_rate_pct": 21.56
+    },
+    "Fiber optic": {
+      "customers": 1755,
+      "churned": 641,
+      "churn_rate_pct": 36.52
+    },
+    "No": {
+      "customers": 844,
+      "churned": 123,
+      "churn_rate_pct": 14.57
+    }
+  },
+  "churn_by_payment_method": {
+    "Bank transfer": {
+      "customers": 1057,
+      "churned": 238,
+      "churn_rate_pct": 22.52
+    },
+    "Credit card": {
+      "customers": 952,
+      "churned": 239,
+      "churn_rate_pct": 25.11
+    },
+    "Electronic check": {
+      "customers": 1385,
+      "churned": 455,
+      "churn_rate_pct": 32.85
+    },
+    "Mailed check": {
+      "customers": 606,
+      "churned": 134,
+      "churn_rate_pct": 22.11
+    }
+  }
+}
